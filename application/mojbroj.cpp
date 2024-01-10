@@ -233,7 +233,7 @@ void Mojbroj::buttonPressedNum()
         }
     }
 
-    QPushButton *button = (QPushButton*)sender();
+    auto *button = (QPushButton*)sender();
     QString number = button->text();
 
     m_mojbroj->chooseNumber(number.toInt());
@@ -246,7 +246,7 @@ void Mojbroj::buttonPressedNum()
 
 void Mojbroj::buttonPressedOp()
 {
-    QPushButton *button = (QPushButton*)sender();
+    auto *button = (QPushButton*)sender();
     QString operation = button->text();
 
     m_mojbroj->chooseOperation(operation);
@@ -355,7 +355,7 @@ void Mojbroj::del()
     QHBoxLayout *horizontalLayout = ui->horizontalLayout_numbers;
     for (int i = 0; i < horizontalLayout->count(); i++)
     {
-        QPushButton *button = qobject_cast<QPushButton*>(horizontalLayout->itemAt(i)->widget());
+        auto *button = qobject_cast<QPushButton*>(horizontalLayout->itemAt(i)->widget());
         if (button && !button->isEnabled() && button->text()==pair.second)
         {
             button->setEnabled(true);

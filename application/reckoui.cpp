@@ -231,14 +231,14 @@ void ReckoUI::on_pbPotvrdi5(){
 }
 
 bool ReckoUI::quess(){
-    QHBoxLayout* horizontalLayout =
+    auto* horizontalLayout =
             qobject_cast<QHBoxLayout*>(ui->verticalLayout->
                                        itemAt(recko->getCurrentRow() - 1)->
                                        layout()->itemAt(0)->layout());
 
     int hits = 0;
     for (int j = 0; j < horizontalLayout->count(); ++j){
-        QLineEdit* lineEdit = qobject_cast<QLineEdit*>(horizontalLayout->itemAt(j)->widget());
+        auto* lineEdit = qobject_cast<QLineEdit*>(horizontalLayout->itemAt(j)->widget());
 
         if (lineEdit) {
             QString userInput = lineEdit->text();
@@ -260,13 +260,13 @@ bool ReckoUI::quess(){
 }
 
 void ReckoUI::colorRow(QString result){
-    QHBoxLayout* horizontalLayout =
+    auto* horizontalLayout =
             qobject_cast<QHBoxLayout*>(ui->verticalLayout->
                                        itemAt(recko->getCurrentRow() - 1)->
                                        layout()->itemAt(0)->layout());
 
     for (int j = 0; j < horizontalLayout->count(); ++j){
-        QLineEdit* lineEdit = qobject_cast<QLineEdit*>(horizontalLayout->itemAt(j)->widget());
+        auto* lineEdit = qobject_cast<QLineEdit*>(horizontalLayout->itemAt(j)->widget());
 
         if (lineEdit) {
             if(result.at(j) == "G"){
@@ -280,13 +280,13 @@ void ReckoUI::colorRow(QString result){
 
 void ReckoUI::writeWord(QString word){
     qDebug() << (recko->getCurrentRow() - 1) << endl;
-    QHBoxLayout* horizontalLayout =
+    auto* horizontalLayout =
             qobject_cast<QHBoxLayout*>(ui->verticalLayout->
                                        itemAt(recko->getCurrentRow() - 1)->
                                        layout()->itemAt(0)->layout());
 
     for (int j = 0; j < horizontalLayout->count(); ++j){
-        QLineEdit* lineEdit = qobject_cast<QLineEdit*>(horizontalLayout->itemAt(j)->widget());
+        auto* lineEdit = qobject_cast<QLineEdit*>(horizontalLayout->itemAt(j)->widget());
 
         if (lineEdit) {
             lineEdit->setText(word.at(j));
@@ -295,13 +295,13 @@ void ReckoUI::writeWord(QString word){
 }
 
 QString ReckoUI::getWord(){
-    QHBoxLayout* horizontalLayout =
+    auto* horizontalLayout =
             qobject_cast<QHBoxLayout*>(ui->verticalLayout->
                                        itemAt(recko->getCurrentRow() - 1)->
                                        layout()->itemAt(0)->layout());
     QString word = "";
     for (int j = 0; j < horizontalLayout->count(); ++j){
-        QLineEdit* lineEdit = qobject_cast<QLineEdit*>(horizontalLayout->itemAt(j)->widget());
+        auto* lineEdit = qobject_cast<QLineEdit*>(horizontalLayout->itemAt(j)->widget());
 
         if (lineEdit) {
             QString userInput = lineEdit->text();
@@ -316,17 +316,17 @@ void ReckoUI::disableRow(int index, bool disable){
     if(index > 4){
         return;
     }
-    QHBoxLayout* Row =
+    auto* Row =
             qobject_cast<QHBoxLayout*>(ui->verticalLayout->
                                        itemAt(index)->
                                        layout()->itemAt(0)->layout());
-    QPushButton* Button =
+    auto* Button =
             qobject_cast<QPushButton*>(ui->verticalLayout->
                                        itemAt(index)->
                                        layout()->itemAt(1)->widget());
 
     for (int j = 0; j < Row->count(); ++j) {
-        QLineEdit* lineEdit = qobject_cast<QLineEdit*>(Row->itemAt(j)->widget());
+        auto* lineEdit = qobject_cast<QLineEdit*>(Row->itemAt(j)->widget());
 
         if (lineEdit) {
             lineEdit->setDisabled(disable);
@@ -352,12 +352,12 @@ void ReckoUI::clearAllRows(){
 }
 
 void ReckoUI::clearRow(int index){
-    QHBoxLayout* Row =
+    auto* Row =
             qobject_cast<QHBoxLayout*>(ui->verticalLayout->
                                        itemAt(index)->
                                        layout()->itemAt(0)->layout());
     for (int j = 0; j < Row->count(); ++j) {
-        QLineEdit* lineEdit = qobject_cast<QLineEdit*>(Row->itemAt(j)->widget());
+        auto* lineEdit = qobject_cast<QLineEdit*>(Row->itemAt(j)->widget());
 
         if (lineEdit) {
             lineEdit->clear();
@@ -403,12 +403,12 @@ void ReckoUI::on_gameEnds(){
 }
 
 void ReckoUI::disableSolution(){
-    QHBoxLayout* Row =
+    auto* Row =
             qobject_cast<QHBoxLayout*>(ui->resenje->layout());
 
 
     for (int j = 0; j < Row->count(); ++j) {
-        QLineEdit* lineEdit = qobject_cast<QLineEdit*>(Row->itemAt(j)->widget());
+        auto* lineEdit = qobject_cast<QLineEdit*>(Row->itemAt(j)->widget());
 
         if (lineEdit) {
             lineEdit->setDisabled(true);
@@ -418,12 +418,12 @@ void ReckoUI::disableSolution(){
 }
 
 void ReckoUI::clearSolution(){
-    QHBoxLayout* Row =
+    auto* Row =
             qobject_cast<QHBoxLayout*>(ui->resenje->layout());
 
 
     for (int j = 0; j < Row->count(); ++j) {
-        QLineEdit* lineEdit = qobject_cast<QLineEdit*>(Row->itemAt(j)->widget());
+        auto* lineEdit = qobject_cast<QLineEdit*>(Row->itemAt(j)->widget());
 
         if (lineEdit) {
             lineEdit->clear();
@@ -435,10 +435,10 @@ void ReckoUI::clearSolution(){
 
 void ReckoUI::showSolution(QString word){
     qDebug() << "showSolution() :)" << endl;
-    QHBoxLayout* Row =
+    auto* Row =
             qobject_cast<QHBoxLayout*>(ui->resenje->layout());
     for (int j = 0; j < Row->count(); ++j) {
-        QLineEdit* lineEdit = qobject_cast<QLineEdit*>(Row->itemAt(j)->widget());
+        auto* lineEdit = qobject_cast<QLineEdit*>(Row->itemAt(j)->widget());
 
         if (lineEdit) {
             lineEdit->setDisabled(false);

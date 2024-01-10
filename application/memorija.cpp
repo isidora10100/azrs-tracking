@@ -105,7 +105,7 @@ void Memorija::initializeGame(QVector<int> &cardIdsVector)
 
             int cardId = cardIdsVector[indeks];
 
-            CardWidget *cardWidget = new CardWidget(cardId,indeks, placeholder);
+            auto *cardWidget = new CardWidget(cardId,indeks, placeholder);
             cardWidget->show();
 
             connect(cardWidget, &CardWidget::clicked, this, &Memorija::onCardClicked);

@@ -43,7 +43,7 @@ void CardWidget::paintEvent(QPaintEvent *event){
     if (isRevealed){
         painter.drawPixmap(0,0,width(),height(),cardImage);
     } else {
-        QColor color = QColor("limegreen");
+        auto color = QColor("limegreen");
         painter.fillRect(0,0,width(),height(),color);
     }
 
