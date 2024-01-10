@@ -2,67 +2,73 @@
 #include <QDebug>
 #include <typeinfo>
 
-PogodiSta::PogodiSta() {
-    loadRandomImage();
+PogodiSta::PogodiSta () { loadRandomImage (); }
+
+PogodiSta::PogodiSta (int index, QString info_m, QString answ)
+{
+  loadRandomImage (index);
+  info = info_m;
+  answer = answ;
 }
 
-PogodiSta::PogodiSta(int index, QString info_m, QString answ)
+void
+PogodiSta::setAnswer (const QString &newAnswer)
 {
-    loadRandomImage(index);
-    info = info_m;
-    answer = answ;
+  answer = newAnswer;
 }
 
-void PogodiSta::setAnswer(const QString &newAnswer)
+QString
+PogodiSta::getAnswer () const
 {
-    answer = newAnswer;
+  return answer;
 }
 
-QString PogodiSta::getAnswer() const
+void
+PogodiSta::setInfo (const QString &newInfo)
 {
-    return answer;
+  info = newInfo;
 }
 
-void PogodiSta::setInfo(const QString &newInfo)
+QString
+PogodiSta::getInfo () const
 {
-    info = newInfo;
+  return info;
 }
 
-
-QString PogodiSta::getInfo() const
+QPixmap
+PogodiSta::getGuessingImage () const
 {
-    return info;
+  return guessingImage;
 }
 
-QPixmap PogodiSta::getGuessingImage() const
+void
+PogodiSta::loadRandomImage (const int index)
 {
-    return guessingImage;
-}
-
-
-void PogodiSta::loadRandomImage(const int index)
-{
-    QDir imageDir(":/guess_img/resources/guessing_images/");
-    QFileInfoList images = imageDir.entryInfoList(QDir::Files);
-    if (!images.isEmpty()){
-        QString imagePath;
-        if(index == -1) {
-            int randomIndex = QRandomGenerator::global()->bounded(images.size());
-            imagePath = images[randomIndex].filePath();
-            QStringList data = images[randomIndex].fileName().split(",");
-            answer = data[0];
-            info = "\"" + data[1].split(".")[0] + "\"";
-        }
-        else {
-            imagePath = images[index].filePath();
-        }
-        guessingImage.load(imagePath);
-        qDebug() << imagePath << " " << QString::number(index);
+  QDir imageDir (":/guess_img/resources/guessing_images/");
+  QFileInfoList images = imageDir.entryInfoList (QDir::Files);
+  if (!images.isEmpty ())
+    {
+	 QString imagePath;
+	 if (index == -1)
+	   {
+		int randomIndex
+		    = QRandomGenerator::global ()->bounded (images.size ());
+		imagePath = images[randomIndex].filePath ();
+		QStringList data = images[randomIndex].fileName ().split (",");
+		answer = data[0];
+		info = "\"" + data[1].split (".")[0] + "\"";
+	   }
+	 else
+	   {
+		imagePath = images[index].filePath ();
+	   }
+	 guessingImage.load (imagePath);
+	 qDebug () << imagePath << " " << QString::number (index);
     }
 }
 
-int PogodiSta::calculatePoints(int roundNumber)
+int
+PogodiSta::calculatePoints (int roundNumber)
 {
-    return 5 * roundNumber;
+  return 5 * roundNumber;
 }
-

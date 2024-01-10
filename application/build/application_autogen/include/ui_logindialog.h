@@ -3,7 +3,8 @@
 **
 ** Created by: Qt User Interface Compiler version 5.12.8
 **
-** WARNING! All changes made in this file will be lost when recompiling UI file!
+** WARNING! All changes made in this file will be lost when recompiling UI
+*file!
 ********************************************************************************/
 
 #ifndef UI_LOGINDIALOG_H
@@ -18,27 +19,31 @@ QT_BEGIN_NAMESPACE
 class Ui_loginDialog
 {
 public:
+  void
+  setupUi (QDialog *loginDialog)
+  {
+    if (loginDialog->objectName ().isEmpty ())
+	 loginDialog->setObjectName (QString::fromUtf8 ("loginDialog"));
+    loginDialog->resize (240, 320);
 
-    void setupUi(QDialog *loginDialog)
-    {
-        if (loginDialog->objectName().isEmpty())
-            loginDialog->setObjectName(QString::fromUtf8("loginDialog"));
-        loginDialog->resize(240, 320);
+    retranslateUi (loginDialog);
 
-        retranslateUi(loginDialog);
+    QMetaObject::connectSlotsByName (loginDialog);
+  } // setupUi
 
-        QMetaObject::connectSlotsByName(loginDialog);
-    } // setupUi
-
-    void retranslateUi(QDialog *loginDialog)
-    {
-        loginDialog->setWindowTitle(QApplication::translate("loginDialog", "Dialog", nullptr));
-    } // retranslateUi
-
+  void
+  retranslateUi (QDialog *loginDialog)
+  {
+    loginDialog->setWindowTitle (
+	   QApplication::translate ("loginDialog", "Dialog", nullptr));
+  } // retranslateUi
 };
 
-namespace Ui {
-    class loginDialog: public Ui_loginDialog {};
+namespace Ui
+{
+class loginDialog : public Ui_loginDialog
+{
+};
 } // namespace Ui
 
 QT_END_NAMESPACE
