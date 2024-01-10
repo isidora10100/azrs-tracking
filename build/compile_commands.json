@@ -1,0 +1,142 @@
+[
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/application",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/application -I/home/user/Desktop/azrs-tracking/application -I/home/user/Desktop/azrs-tracking/build/application/application_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/application.dir/application_autogen/mocs_compilation.cpp.o -c /home/user/Desktop/azrs-tracking/build/application/application_autogen/mocs_compilation.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/build/application/application_autogen/mocs_compilation.cpp"
+},
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/application",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/application -I/home/user/Desktop/azrs-tracking/application -I/home/user/Desktop/azrs-tracking/build/application/application_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/application.dir/cardwidget.cpp.o -c /home/user/Desktop/azrs-tracking/application/cardwidget.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/application/cardwidget.cpp"
+},
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/application",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/application -I/home/user/Desktop/azrs-tracking/application -I/home/user/Desktop/azrs-tracking/build/application/application_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/application.dir/game.cpp.o -c /home/user/Desktop/azrs-tracking/application/game.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/application/game.cpp"
+},
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/application",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/application -I/home/user/Desktop/azrs-tracking/application -I/home/user/Desktop/azrs-tracking/build/application/application_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/application.dir/infolog.cpp.o -c /home/user/Desktop/azrs-tracking/application/infolog.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/application/infolog.cpp"
+},
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/application",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/application -I/home/user/Desktop/azrs-tracking/application -I/home/user/Desktop/azrs-tracking/build/application/application_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/application.dir/kozna.cpp.o -c /home/user/Desktop/azrs-tracking/application/kozna.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/application/kozna.cpp"
+},
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/application",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/application -I/home/user/Desktop/azrs-tracking/application -I/home/user/Desktop/azrs-tracking/build/application/application_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/application.dir/koznaui.cpp.o -c /home/user/Desktop/azrs-tracking/application/koznaui.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/application/koznaui.cpp"
+},
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/application",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/application -I/home/user/Desktop/azrs-tracking/application -I/home/user/Desktop/azrs-tracking/build/application/application_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/application.dir/logindialog.cpp.o -c /home/user/Desktop/azrs-tracking/application/logindialog.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/application/logindialog.cpp"
+},
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/application",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/application -I/home/user/Desktop/azrs-tracking/application -I/home/user/Desktop/azrs-tracking/build/application/application_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/application.dir/main.cpp.o -c /home/user/Desktop/azrs-tracking/application/main.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/application/main.cpp"
+},
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/application",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/application -I/home/user/Desktop/azrs-tracking/application -I/home/user/Desktop/azrs-tracking/build/application/application_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/application.dir/mainwindow.cpp.o -c /home/user/Desktop/azrs-tracking/application/mainwindow.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/application/mainwindow.cpp"
+},
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/application",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/application -I/home/user/Desktop/azrs-tracking/application -I/home/user/Desktop/azrs-tracking/build/application/application_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/application.dir/memorija.cpp.o -c /home/user/Desktop/azrs-tracking/application/memorija.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/application/memorija.cpp"
+},
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/application",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/application -I/home/user/Desktop/azrs-tracking/application -I/home/user/Desktop/azrs-tracking/build/application/application_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/application.dir/mojbroj.cpp.o -c /home/user/Desktop/azrs-tracking/application/mojbroj.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/application/mojbroj.cpp"
+},
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/application",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/application -I/home/user/Desktop/azrs-tracking/application -I/home/user/Desktop/azrs-tracking/build/application/application_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/application.dir/mojbrojlogic.cpp.o -c /home/user/Desktop/azrs-tracking/application/mojbrojlogic.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/application/mojbrojlogic.cpp"
+},
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/application",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/application -I/home/user/Desktop/azrs-tracking/application -I/home/user/Desktop/azrs-tracking/build/application/application_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/application.dir/pocetniekran.cpp.o -c /home/user/Desktop/azrs-tracking/application/pocetniekran.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/application/pocetniekran.cpp"
+},
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/application",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/application -I/home/user/Desktop/azrs-tracking/application -I/home/user/Desktop/azrs-tracking/build/application/application_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/application.dir/podrunda.cpp.o -c /home/user/Desktop/azrs-tracking/application/podrunda.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/application/podrunda.cpp"
+},
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/application",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/application -I/home/user/Desktop/azrs-tracking/application -I/home/user/Desktop/azrs-tracking/build/application/application_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/application.dir/podrundaui.cpp.o -c /home/user/Desktop/azrs-tracking/application/podrundaui.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/application/podrundaui.cpp"
+},
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/application",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/application -I/home/user/Desktop/azrs-tracking/application -I/home/user/Desktop/azrs-tracking/build/application/application_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/application.dir/pogodista.cpp.o -c /home/user/Desktop/azrs-tracking/application/pogodista.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/application/pogodista.cpp"
+},
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/application",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/application -I/home/user/Desktop/azrs-tracking/application -I/home/user/Desktop/azrs-tracking/build/application/application_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/application.dir/pogodistaui.cpp.o -c /home/user/Desktop/azrs-tracking/application/pogodistaui.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/application/pogodistaui.cpp"
+},
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/application",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/application -I/home/user/Desktop/azrs-tracking/application -I/home/user/Desktop/azrs-tracking/build/application/application_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/application.dir/recko.cpp.o -c /home/user/Desktop/azrs-tracking/application/recko.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/application/recko.cpp"
+},
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/application",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/application -I/home/user/Desktop/azrs-tracking/application -I/home/user/Desktop/azrs-tracking/build/application/application_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/application.dir/reckoui.cpp.o -c /home/user/Desktop/azrs-tracking/application/reckoui.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/application/reckoui.cpp"
+},
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/application",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/application -I/home/user/Desktop/azrs-tracking/application -I/home/user/Desktop/azrs-tracking/build/application/application_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/application.dir/resultdialog.cpp.o -c /home/user/Desktop/azrs-tracking/application/resultdialog.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/application/resultdialog.cpp"
+},
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/application",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/application -I/home/user/Desktop/azrs-tracking/application -I/home/user/Desktop/azrs-tracking/build/application/application_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/application.dir/application_autogen/EWIEGA46WW/qrc_resources.cpp.o -c /home/user/Desktop/azrs-tracking/build/application/application_autogen/EWIEGA46WW/qrc_resources.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/build/application/application_autogen/EWIEGA46WW/qrc_resources.cpp"
+},
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/server/server",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/server/server -I/home/user/Desktop/azrs-tracking/server/server -I/home/user/Desktop/azrs-tracking/build/server/server/ServerApplication_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/ServerApplication.dir/ServerApplication_autogen/mocs_compilation.cpp.o -c /home/user/Desktop/azrs-tracking/build/server/server/ServerApplication_autogen/mocs_compilation.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/build/server/server/ServerApplication_autogen/mocs_compilation.cpp"
+},
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/server/server",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/server/server -I/home/user/Desktop/azrs-tracking/server/server -I/home/user/Desktop/azrs-tracking/build/server/server/ServerApplication_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/ServerApplication.dir/lobby.cpp.o -c /home/user/Desktop/azrs-tracking/server/server/lobby.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/server/server/lobby.cpp"
+},
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/server/server",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/server/server -I/home/user/Desktop/azrs-tracking/server/server -I/home/user/Desktop/azrs-tracking/build/server/server/ServerApplication_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/ServerApplication.dir/main.cpp.o -c /home/user/Desktop/azrs-tracking/server/server/main.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/server/server/main.cpp"
+},
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/server/server",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/server/server -I/home/user/Desktop/azrs-tracking/server/server -I/home/user/Desktop/azrs-tracking/build/server/server/ServerApplication_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/ServerApplication.dir/player.cpp.o -c /home/user/Desktop/azrs-tracking/server/server/player.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/server/server/player.cpp"
+},
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/server/server",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/server/server -I/home/user/Desktop/azrs-tracking/server/server -I/home/user/Desktop/azrs-tracking/build/server/server/ServerApplication_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/ServerApplication.dir/server.cpp.o -c /home/user/Desktop/azrs-tracking/server/server/server.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/server/server/server.cpp"
+},
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/server/server",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/server/server -I/home/user/Desktop/azrs-tracking/server/server -I/home/user/Desktop/azrs-tracking/build/server/server/ServerApplication_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/ServerApplication.dir/session.cpp.o -c /home/user/Desktop/azrs-tracking/server/server/session.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/server/server/session.cpp"
+},
+{
+  "directory": "/home/user/Desktop/azrs-tracking/build/server/server",
+  "command": "/usr/bin/c++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/user/Desktop/azrs-tracking/build/server/server -I/home/user/Desktop/azrs-tracking/server/server -I/home/user/Desktop/azrs-tracking/build/server/server/ServerApplication_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtNetwork    -fPIC -std=gnu++17 -o CMakeFiles/ServerApplication.dir/ServerApplication_autogen/EWIEGA46WW/qrc_resources.cpp.o -c /home/user/Desktop/azrs-tracking/build/server/server/ServerApplication_autogen/EWIEGA46WW/qrc_resources.cpp",
+  "file": "/home/user/Desktop/azrs-tracking/build/server/server/ServerApplication_autogen/EWIEGA46WW/qrc_resources.cpp"
+}
+]
